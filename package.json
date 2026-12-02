@@ -1,0 +1,5 @@
+{
+  "name": "vision-aid",
+  "private": true,
+  "scripts": { "test": "node --test tests/js/*.test.mjs" }
+}

@@ -1,0 +1,6 @@
+flask>=3.0
+cryptography>=42        # self-signed HTTPS so the phone allows the camera
+ultralytics>=8.3        # YOLOv8n object detection
+opencv-python>=4.9      # decode the JPEG frame from the phone
+numpy>=1.26
+pytest>=8.0
